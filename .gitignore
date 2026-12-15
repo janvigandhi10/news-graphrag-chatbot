@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.deepeval/
+*.log
+
+# Generated data: re-create with scripts/scrape_news.py and the app's "Build LightRAG Index" button
+data/news_articles*.csv
+data/news_articles*.jsonl
+data/news_vector_store.pkl
+data/lightrag_storage/

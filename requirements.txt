@@ -1,0 +1,16 @@
+# Streamlit GraphRAG app
+streamlit
+lightrag-hku
+qdrant-client
+networkx
+requests
+pandas
+numpy
+
+# Scraping
+scrapy
+w3lib
+
+# Notebook: embeddings + evaluation
+sentence-transformers
+deepeval
